@@ -1,7 +1,7 @@
 import type Postagem from "./Postagem";
 
-export default interface Tema {
+export default interface Categoria {
     id: number;
     descricao: string;
-    postagem?: Postagem[] | null;
+    produto?: Produto[] | null;
 }
